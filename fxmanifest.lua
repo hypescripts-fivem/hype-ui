@@ -4,7 +4,7 @@ lua54 'yes'
 
 author 'HypeScripts'
 description 'Standalone UI suite: notify, progress, dialogs, menus, radial, text UI and minigames'
-version '1.0.0'
+version '1.0.1'
 
 dependency 'ox_lib'
 
