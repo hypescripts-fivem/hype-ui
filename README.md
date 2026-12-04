@@ -21,6 +21,12 @@ in one resource. Every export also takes the ox_lib data shape, and the whole lo
 
 ---
 
+## Support
+
+This project is free and will stay that way. If it saved you some time and you'd like to say thanks, you can buy me a coffee. Most of what comes in is passed on to stray animals, children fighting cancer and women affected by violence, so even a small coffee goes a long way.
+
+<a href="https://buymeacoffee.com/vezironidev"><img src=".github/assets/bmc-button.svg" alt="Buy me a coffee" height="48"></a>
+
 ## Features
 
 | | |
@@ -139,12 +145,6 @@ end
 -- Server: a notification for one player
 TriggerClientEvent('hype-ui:notify', source, { type = 'info', title = 'Payday', description = '$1,250 deposited' })
 ```
-
-## Support
-
-This project is free and will stay that way. If it saved you some time and you'd like to say thanks, you can buy me a coffee. Most of what comes in is passed on to stray animals, children fighting cancer and women affected by violence, so even a small coffee goes a long way.
-
-<a href="https://buymeacoffee.com/vezironidev"><img src=".github/assets/bmc-button.svg" alt="Buy me a coffee" height="48"></a>
 
 ## License
 
