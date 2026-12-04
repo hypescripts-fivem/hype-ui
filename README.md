@@ -269,8 +269,6 @@ end
 TriggerClientEvent('hype-ui:notify', source, { type = 'info', title = 'Payday', description = '$1,250 deposited' })
 ```
 
-Per-component guides live in [`docs/`](docs).
-
 ## More free scripts
 
 | Script | Link |
