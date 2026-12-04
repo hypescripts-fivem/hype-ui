@@ -4,28 +4,9 @@ local openId = nil
 local openItems = nil
 local showId = 0
 
-local function str(v)
-    return type(v) == 'string' and v or nil
-end
-
-local function bool(v)
-    if type(v) == 'boolean' then return v end
-    return nil
-end
-
-local function call(fn, ...)
-    if not fn then return end
-
-    local ok, err = pcall(fn, ...)
-    if not ok then print(('^1[hype-ui] context callback failed: %s^7'):format(tostring(err))) end
-end
-
-local function scalar(v)
-    local t = type(v)
-    if t == 'string' then return v end
-    if t == 'number' or t == 'boolean' then return tostring(v) end
-    return nil
-end
+local str = HypeUI.str
+local bool = HypeUI.bool
+local scalar = HypeUI.scalar
 
 local function percent(v)
     v = HypeUI.finite(v)
@@ -126,7 +107,7 @@ local function closeContext(callExit, sendHide)
     HypeUI.focus('context', false)
     if sendHide then HypeUI.send('context:hide') end
 
-    if callExit and menu then call(menu.onExit) end
+    if callExit and menu then HypeUI.call('context', menu.onExit) end
 end
 
 local function showContext(id)
@@ -206,7 +187,7 @@ RegisterNUICallback('context:select', function(data, cb)
 
     closeContext(false, true)
 
-    call(item.onSelect, item.args)
+    HypeUI.call('context', item.onSelect, item.args)
     if item.event then TriggerEvent(item.event, item.args) end
     if item.serverEvent then TriggerServerEvent(item.serverEvent, item.args) end
 end)
@@ -218,7 +199,7 @@ RegisterNUICallback('context:back', function(data, cb)
     local menu = menus[openId]
     if not menu or type(menu.menu) ~= 'string' then return end
 
-    call(menu.onBack)
+    HypeUI.call('context', menu.onBack)
 
     local ok, err = pcall(showContext, menu.menu)
     if not ok then print(('^1[hype-ui] context: %s^7'):format(tostring(err))) end

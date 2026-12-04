@@ -21,6 +21,7 @@ server_scripts {
 ox_lib 'locale'
 
 client_scripts {
+    'client/cl-functions.lua',
     'client/cl-nui.lua',
     'client/cl-theme.lua',
     'client/cl-notify.lua',

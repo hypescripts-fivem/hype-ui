@@ -22,11 +22,6 @@ function HypeUI.send(action, payload)
     dispatch(action, payload)
 end
 
-function HypeUI.finite(v)
-    if type(v) == 'number' and v == v and v ~= math.huge and v ~= -math.huge then return v end
-    return nil
-end
-
 function HypeUI.enabled(name)
     if Config.Components[name] then return true end
 

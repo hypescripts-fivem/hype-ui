@@ -12,16 +12,7 @@ local shown = {}
 
 local PAGE_ITEMS = 7
 
-local function str(v)
-    return type(v) == 'string' and v or nil
-end
-
-local function call(fn, ...)
-    if not fn then return end
-
-    local ok, err = pcall(fn, ...)
-    if not ok then print(('^1[hype-ui] radial callback failed: %s^7'):format(tostring(err))) end
-end
+local str = HypeUI.str
 
 local function pickItem(item)
     if type(item) ~= 'table' then item = {} end
@@ -343,7 +334,7 @@ RegisterNUICallback('radial:select', function(data, cb)
         local ok, err = pcall(function() return exports[resource][onSelect](0, menuId, index) end)
         if not ok then print(('^1[hype-ui] radial callback failed: %s^7'):format(tostring(err))) end
     elseif onSelect then
-        call(onSelect, menuId, index)
+        HypeUI.call('radial', onSelect, menuId, index)
     end
 end)
 

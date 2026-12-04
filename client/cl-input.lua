@@ -19,18 +19,9 @@ local function closeInput()
     finish(nil)
 end
 
-local function str(v)
-    return type(v) == 'string' and v or nil
-end
-
-local function num(v)
-    return HypeUI.finite(v)
-end
-
-local function bool(v)
-    if type(v) == 'boolean' then return v end
-    return nil
-end
+local str = HypeUI.str
+local num = HypeUI.finite
+local bool = HypeUI.bool
 
 local function pickDefault(v)
     local t = type(v)

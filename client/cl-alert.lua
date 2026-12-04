@@ -19,9 +19,7 @@ local function closeAlert(reason)
     finish(reason)
 end
 
-local function str(v)
-    return type(v) == 'string' and v or nil
-end
+local str = HypeUI.str
 
 local function pick(data, id)
     local labels = type(data.labels) == 'table' and data.labels or {}

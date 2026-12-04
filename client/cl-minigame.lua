@@ -32,10 +32,7 @@ local function minigameActive()
     return active ~= nil
 end
 
-local function str(v, max)
-    if type(v) ~= 'string' or #v > (max or 200) then return nil end
-    return v
-end
+local str = HypeUI.str
 
 local function strList(list)
     if type(list) ~= 'table' then return nil end
@@ -87,8 +84,8 @@ local function pick(game, data, id)
         game = game,
         difficulty = difficulty,
         rounds = HypeUI.finite(data.rounds),
-        title = str(data.title),
-        description = str(data.description),
+        title = str(data.title, 200),
+        description = str(data.description, 200),
         keys = strList(data.keys or data.inputs),
         words = strList(data.words),
         key = str(data.key, 8),

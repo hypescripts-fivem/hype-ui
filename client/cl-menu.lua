@@ -4,28 +4,9 @@ local openId = nil
 local showId = 0
 local looping = false
 
-local function str(v)
-    return type(v) == 'string' and v or nil
-end
-
-local function call(fn, ...)
-    if not fn then return end
-
-    local ok, err = pcall(fn, ...)
-    if not ok then print(('^1[hype-ui] menu callback failed: %s^7'):format(tostring(err))) end
-end
-
-local function bool(v)
-    if type(v) == 'boolean' then return v end
-    return nil
-end
-
-local function scalar(v)
-    local t = type(v)
-    if t == 'string' then return v end
-    if t == 'number' then return HypeUI.finite(v) and tostring(v) or nil end
-    return nil
-end
+local str = HypeUI.str
+local bool = HypeUI.bool
+local scalar = HypeUI.scalar
 
 local function pickValues(values)
     if type(values) ~= 'table' then return nil end
@@ -109,7 +90,7 @@ local function closeMenu(callExit, sendHide, key)
     HypeUI.focus('menu', false)
     if sendHide then HypeUI.send('menu:hide') end
 
-    if callExit and menu then call(menu.onClose, key) end
+    if callExit and menu then HypeUI.call('menu', menu.onClose, key) end
 end
 
 local function showMenu(id, startIndex)
@@ -221,7 +202,7 @@ RegisterNUICallback('menu:selected', function(data, cb)
         second = data.checked
     end
 
-    call(menu.onSelected, index, second, args)
+    HypeUI.call('menu', menu.onSelected, index, second, args)
 end)
 
 RegisterNUICallback('menu:side', function(data, cb)
@@ -230,7 +211,7 @@ RegisterNUICallback('menu:side', function(data, cb)
 
     local option, index = selectedOption(data)
     local menu = menus[openId]
-    if option then call(menu.onSideScroll, index, scroll(data), option.args) end
+    if option then HypeUI.call('menu', menu.onSideScroll, index, scroll(data), option.args) end
 end)
 
 RegisterNUICallback('menu:check', function(data, cb)
@@ -239,7 +220,7 @@ RegisterNUICallback('menu:check', function(data, cb)
 
     local option, index = selectedOption(data)
     local menu = menus[openId]
-    if option then call(menu.onCheck, index, data.checked, option.args) end
+    if option then HypeUI.call('menu', menu.onCheck, index, data.checked, option.args) end
 end)
 
 RegisterNUICallback('menu:confirm', function(data, cb)
@@ -253,7 +234,7 @@ RegisterNUICallback('menu:confirm', function(data, cb)
 
     if option.close ~= false then closeMenu(false, true) end
 
-    call(menu.cb, index, scroll(data), option.args, bool(data.checked))
+    HypeUI.call('menu', menu.cb, index, scroll(data), option.args, bool(data.checked))
 end)
 
 RegisterNUICallback('menu:close', function(data, cb)
