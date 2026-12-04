@@ -87,7 +87,7 @@ Everything lives in [`config/shared.lua`](config/shared.lua):
 | `Components` | Set any of `notify`, `progress`, `textui`, `alert`, `input`, `context`, `menu`, `radial`, `minigames` to `false` to turn it off |
 | `Debug` | Registers `/hypeui_test` for a quick in-game check of every component |
 
-The look itself (accent, colours, corners, scale, styles and positions) is not in the config. It is the server theme, set in `/hypeui` and stored in `data/theme.json`. See [docs/theme.md](docs/theme.md).
+The look itself (accent, colours, corners, scale, styles and positions) is not in the config. It is the server theme, set in `/hypeui` and stored in `data/theme.json`.
 
 ## Controls
 
@@ -113,18 +113,18 @@ lib.notify({ title = 'Vehicle parked', description = 'Garage: Pillbox Hill', typ
 exports['hype-ui']:notify({ title = 'Vehicle parked', description = 'Garage: Pillbox Hill', type = 'success' })
 ```
 
-| Component | Exports | Docs |
-| --- | --- | --- |
-| Notify | `notify(data)` | [notify.md](docs/notify.md) |
-| Progress | `progressBar(data)`, `progressCircle(data)`, `cancelProgress()`, `progressActive()` | [progress.md](docs/progress.md) |
-| Text UI | `showText(data)`, `hideText()`, `isTextOpen()` | [text-ui.md](docs/text-ui.md) |
-| Alert | `alert(data)`, `closeAlert()` (ox: `alertDialog`, `closeAlertDialog`) | [alert.md](docs/alert.md) |
-| Input | `input(heading, rows, options)`, `closeInput()` (ox: `inputDialog`, `closeInputDialog`) | [input.md](docs/input.md) |
-| Context | `registerContext(menu)`, `showContext(id)`, `hideContext(onExit)`, `getOpenContextMenu()` | [context.md](docs/context.md) |
-| List menu | `registerMenu(data, cb)`, `showMenu(id, startIndex)`, `hideMenu(onExit)`, `getOpenMenu()`, `setMenuOptions(id, options, index)` | [menu.md](docs/menu.md) |
-| Radial | `addRadialItem`, `removeRadialItem`, `clearRadialItems`, `registerRadial`, `showRadialMenu`, `hideRadial`, `disableRadial`, `getCurrentRadialId` | [radial.md](docs/radial.md) |
-| Minigames | `circleProgress`, `keyCircle`, `keySpam`, `numberSlide`, `pathFind`, `lightsOut`, `untangle`, `wordWiz`, `cancelMinigame()`, `minigameActive()` (ox: `skillCheck`) | [minigame.md](docs/minigame.md) |
-| Theme | `getTheme()` (client and server), `setTheme(theme)` (server) | [theme.md](docs/theme.md) |
+| Component | Exports |
+| --- | --- |
+| Notify | `notify(data)` |
+| Progress | `progressBar(data)`, `progressCircle(data)`, `cancelProgress()`, `progressActive()` |
+| Text UI | `showText(data)`, `hideText()`, `isTextOpen()` |
+| Alert | `alert(data)`, `closeAlert()` (ox: `alertDialog`, `closeAlertDialog`) |
+| Input | `input(heading, rows, options)`, `closeInput()` (ox: `inputDialog`, `closeInputDialog`) |
+| Context | `registerContext(menu)`, `showContext(id)`, `hideContext(onExit)`, `getOpenContextMenu()` |
+| List menu | `registerMenu(data, cb)`, `showMenu(id, startIndex)`, `hideMenu(onExit)`, `getOpenMenu()`, `setMenuOptions(id, options, index)` |
+| Radial | `addRadialItem`, `removeRadialItem`, `clearRadialItems`, `registerRadial`, `showRadialMenu`, `hideRadial`, `disableRadial`, `getCurrentRadialId` |
+| Minigames | `circleProgress`, `keyCircle`, `keySpam`, `numberSlide`, `pathFind`, `lightsOut`, `untangle`, `wordWiz`, `cancelMinigame()`, `minigameActive()` (ox: `skillCheck`) |
+| Theme | `getTheme()` (client and server), `setTheme(theme)` (server) |
 
 ```lua
 -- Client: a lockpick with three skill checks
