@@ -1,0 +1,347 @@
+{
+  "ui": {
+    "progress": {
+      "label": "İŞLEM SÜRÜYOR",
+      "cancel": "iptal"
+    },
+    "notify": {
+      "label": {
+        "success": "BAŞARILI",
+        "error": "HATA",
+        "info": "BİLGİ",
+        "warning": "UYARI"
+      }
+    },
+    "settings": {
+      "title": "hype-ui ayarları",
+      "scope_personal": "Benim temam",
+      "scope_server": "Sunucu varsayılanı",
+      "using_default": "Sunucu varsayılanı kullanılıyor",
+      "using_personal": "Kendi temanı kullanıyorsun",
+      "use_default": "Varsayılan temayı kullan",
+      "use_default_confirm": "Geçmek için tekrar tıkla",
+      "server_hint": "Buradaki değişiklikler kendi teması olmayan tüm oyunculara uygulanır",
+      "accent": "Vurgu rengi",
+      "radius": "Köşeler",
+      "scale": "Ölçek",
+      "mode": "Tema",
+      "mode_dark": "Koyu",
+      "mode_light": "Açık",
+      "opacity": "Opaklık",
+      "sound": "Ses",
+      "style": "Stil",
+      "alert_style": "Alert stili",
+      "context_style": "Context stili",
+      "radial_style": "Radyal stili",
+      "position": "Konum",
+      "position_auto": "Otomatik (stil varsayılanı)",
+      "duration": "Süre",
+      "preview_btn": "Önizle",
+      "cancel": "Vazgeç",
+      "save": "Kaydet",
+      "tabs": {
+        "appearance": "Renk ve şekil",
+        "notify": "Bildirim",
+        "progress": "İlerleme",
+        "textui": "Text UI",
+        "menus": "Menüler",
+        "themes": "Temalar",
+        "share": "Paylaş"
+      },
+      "radius_options": {
+        "none": "Yok",
+        "sm": "Küçük",
+        "md": "Orta",
+        "lg": "Büyük",
+        "custom": "Özel"
+      },
+      "preview": {
+        "sample": "Örnek",
+        "sample_desc": "Böyle görünür"
+      },
+      "panel_sub": "Arayüz ayarları",
+      "groups": {
+        "look": "Görünüm",
+        "parts": "Bileşenler"
+      },
+      "tab_desc": {
+        "themes": "Renkleri, köşeleri ve bileşen stillerini tek seferde değiştirir.",
+        "appearance": "Vurgu rengi, yüzey renkleri, köşeler ve ölçek.",
+        "notify": "Bildirimlerin stili, konumu ve ekranda kalma süresi.",
+        "progress": "İlerleme çubuğunun stili ve konumu.",
+        "textui": "Etkileşim ipucunun ekrandaki yeri.",
+        "menus": "Alert, context ve radyal menünün stili.",
+        "share": "Temanı bir kodla paylaş ya da başkasının temasını içeri al."
+      },
+      "themes_note": "Ölçek, ses, opaklık, konumlar ve süreler temadan etkilenmez.",
+      "custom_look": "Özel",
+      "reset_default": "Varsayılana dön",
+      "reset_confirm": "Emin misin? Tekrar tıkla",
+      "unsaved": "Kaydedilmemiş değişiklikler var.",
+      "revert": "Geri al",
+      "close": "Kapat",
+      "cards": {
+        "surface": {
+          "title": "Yüzey ve yazı",
+          "desc": "Arka plan, kenar ve yazı renkleri."
+        },
+        "shape": {
+          "title": "Şekil",
+          "desc": "Köşeler, ölçek ve opaklık. Her bileşene uygulanır."
+        },
+        "sound": {
+          "title": "Ses",
+          "desc": "Bildirim, menü ve minigame sesleri."
+        },
+        "style": {
+          "title": "Stil",
+          "desc": "Çağrıda style verilmezse bu kullanılır."
+        },
+        "place": {
+          "title": "Konum",
+          "desc": "Çağrıda position verilmezse bu kullanılır."
+        },
+        "timing": {
+          "title": "Süre",
+          "desc": "Çağrıda duration verilmezse bu kullanılır."
+        },
+        "dialogs": {
+          "title": "Diyaloglar",
+          "desc": "Onay penceresi ve context menü."
+        },
+        "wheel": {
+          "title": "Radyal menü",
+          "desc": "Ekranın ortasında açılan çark."
+        },
+        "colors": {
+          "title": "Vurgu ve durum",
+          "desc": "Vurgu rengi ve bildirim, uyarı gibi durum renkleri."
+        }
+      },
+      "palette": "Palet",
+      "palette_from": "%s paleti",
+      "palette_none": "Veyra varsayılanı",
+      "palette_clear": "Varsayılana dön",
+      "mode_hint": "Modu değiştirmek palet ve durum renklerini sıfırlar.",
+      "notify_styles": {
+        "ox": "Kart, solda ikon",
+        "island": "Üst ortada kapsül",
+        "ribbon": "GTA tarzı şerit",
+        "ring": "Süre halkalı kapsül"
+      },
+      "progress_styles": {
+        "island": "Üst ortada kapsül",
+        "segments": "Segmentli şerit",
+        "line": "İnce çizgi"
+      },
+      "radial_styles": {
+        "ring": "Boşluklu dilimler, büyük merkez",
+        "disc": "Tek parça disk",
+        "wheel": "Silah çarkı gibi, ortada ad"
+      },
+      "dialog_styles": {
+        "panel": "Başlık şeritli",
+        "minimal": "Kompakt"
+      },
+      "themes": {
+        "veyra": {
+          "name": "Veyra",
+          "note": "Varsayılan. Admin ve MDT ile aynı."
+        },
+        "grafit": {
+          "name": "Grafit",
+          "note": "Soğuk arduvaz, dar köşeler, kapsül bildirimler."
+        },
+        "kehribar": {
+          "name": "Kehribar",
+          "note": "Sıcak kahve tonları, GTA şeridi ve çark."
+        },
+        "orman": {
+          "name": "Orman",
+          "note": "Yeşile çalan siyah, yumuşak geniş köşeler."
+        },
+        "bordo": {
+          "name": "Bordo",
+          "note": "Şarap kırmızısı, halka sayaçlı bildirimler."
+        },
+        "gece": {
+          "name": "Gece",
+          "note": "Lacivert zemin, camgöbeği vurgu."
+        },
+        "murekkep": {
+          "name": "Mürekkep",
+          "note": "Saf siyah, sıfır köşe, sinyal turuncusu."
+        },
+        "zeytin": {
+          "name": "Zeytin",
+          "note": "Haki ve toprak tonları, sade."
+        },
+        "kagit": {
+          "name": "Kâğıt",
+          "note": "Açık tema. Sıcak kâğıt ve kiremit."
+        },
+        "kar": {
+          "name": "Kar",
+          "note": "Açık tema. Beyaz zemin ve kobalt."
+        }
+      },
+      "mode_tag": {
+        "dark": "Koyu",
+        "light": "Açık"
+      },
+      "share": {
+        "export_title": "Dışa aktar",
+        "export_desc": "Şu an düzenlenen temanın kodu. Kopyalayıp paylaşabilirsin.",
+        "copy": "Kopyala",
+        "copied": "Kopyalandı",
+        "import_title": "İçe aktar",
+        "import_desc": "Bir tema kodunu yapıştır. Kaydedene kadar yalnızca önizlenir.",
+        "placeholder": "hypeui1:...",
+        "apply": "Uygula",
+        "everything": "Konum, süre ve ölçeği de al",
+        "everything_desc": "Kapalıyken yalnızca renkler, köşeler ve stiller alınır.",
+        "error": "Bu geçerli bir tema kodu değil.",
+        "done": "Tema uygulandı. Kalıcı olması için kaydet."
+      },
+      "color_groups": {
+        "background": "Arka plan",
+        "text": "Yazı"
+      },
+      "status_reset": "Varsayılana dön",
+      "colors": {
+        "accent": {
+          "name": "Vurgu",
+          "desc": "Butonlar, seçili öğeler, ilerleme dolguları"
+        },
+        "success": {
+          "name": "Başarılı",
+          "desc": "Onaylar ve tamamlanan işler"
+        },
+        "warning": {
+          "name": "Uyarı",
+          "desc": "Dikkat isteyen ve bekleyen durumlar"
+        },
+        "danger": {
+          "name": "Hata",
+          "desc": "Başarısız ve geri alınamaz işlemler"
+        },
+        "info": {
+          "name": "Bilgi",
+          "desc": "Bilgilendirme bildirimleri"
+        },
+        "base": {
+          "name": "Zemin",
+          "desc": "Pencerelerin en alt katmanı"
+        },
+        "surface": {
+          "name": "Yüzey",
+          "desc": "Kartlar, menüler ve bildirimler"
+        },
+        "muted": {
+          "name": "Dolgu",
+          "desc": "Alanlar, izler ve pasif öğeler"
+        },
+        "mutedHover": {
+          "name": "Dolgu (üzerinde)",
+          "desc": "Fare üstündeki ve basılı öğeler"
+        },
+        "border": {
+          "name": "Kenar",
+          "desc": "Çerçeveler ve ayırıcılar"
+        },
+        "text": {
+          "name": "Yazı",
+          "desc": "Başlıklar ve ana metin"
+        },
+        "textMuted": {
+          "name": "İkincil yazı",
+          "desc": "Açıklamalar ve etiketler"
+        },
+        "textFaint": {
+          "name": "Soluk yazı",
+          "desc": "İpuçları ve önemsiz bilgiler"
+        }
+      },
+      "saved": "Kaydedildi"
+    },
+    "alert": {
+      "confirm": "Onayla",
+      "cancel": "Vazgeç"
+    },
+    "context": {
+      "back": "Geri"
+    },
+    "radial": {
+      "back": "Geri",
+      "close": "Kapat",
+      "more": "Diğer"
+    },
+    "menu": {
+      "keys": {
+        "navigate": "Gez",
+        "scroll": "Değiştir",
+        "select": "Seç",
+        "close": "Kapat"
+      }
+    },
+    "input": {
+      "submit": "Gönder",
+      "cancel": "Vazgeç",
+      "required": "Bu alan zorunlu",
+      "too_short": "En az %s karakter"
+    },
+    "minigame": {
+      "success": "Başarılı",
+      "failed": "Başarısız",
+      "circleProgress": {
+        "title": "Skill check",
+        "sub": "Kilit açılıyor",
+        "hint": "İbre vurgulu bölgedeyken %s"
+      },
+      "keyCircle": {
+        "title": "Key circle",
+        "sub": "Bağlantı kuruluyor",
+        "hint": "Halka kapanmadan harfe bas"
+      },
+      "keySpam": {
+        "title": "Zorla",
+        "sub": "Kapıyı kırıyorsun",
+        "hint": "%s tuşuna hızlı bas",
+        "seconds": "%s sn",
+        "power": "Güç"
+      },
+      "numberSlide": {
+        "title": "Number slide",
+        "sub": "Sinyal eşleniyor",
+        "hint": "Sayı vurgulu alana gelince %s–%s"
+      },
+      "pathFind": {
+        "title": "Path find",
+        "sub": "Devre bağlanıyor",
+        "hint": "Noktaları 1'den başlayarak sırayla tıkla"
+      },
+      "lightsOut": {
+        "title": "Lights out",
+        "sub": "Kasa paneli",
+        "hint": "Bir kareye tıklamak onu ve komşularını değiştirir",
+        "moves": "%s hamle"
+      },
+      "untangle": {
+        "title": "Untangle",
+        "sub": "Kablolar çözülüyor",
+        "hint": "Noktaları sürükle, hiçbir çizgi kesişmesin",
+        "crossing": "%s çizgi kesişiyor"
+      },
+      "wordWiz": {
+        "title": "Word wiz",
+        "sub": "Şifreyi çöz · 5 harf",
+        "hint": "Yaz, %s ile dene · yeşil = doğru yer, sarı = var"
+      }
+    }
+  },
+  "no_permission": "Ayarları açmak için yetkin yok.",
+  "theme_save_failed": "Teman kaydedilemedi. Biraz bekleyip tekrar dene.",
+  "ui_not_ready": "Arayüz henüz yüklenmedi.",
+  "radial_open": "Radyal menüyü aç (hype-ui)",
+  "cancel_progress": "İşlemi iptal et"
+}

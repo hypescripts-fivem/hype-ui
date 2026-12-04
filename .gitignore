@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+web/tests
+web/scripts
+
+# Superpowers working files (brainstorm, plans, specs)
+.superpowers/
+docs/superpowers/
+docs/*.md
+
+# Server data written at runtime
+data/theme.json
+theme.json
+
+# Release archives, logs, editor/OS files
+*.zip
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

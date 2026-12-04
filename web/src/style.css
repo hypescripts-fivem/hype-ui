@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --color-accent: var(--accent);
+  --color-accent-soft: color-mix(in srgb, var(--accent) 16%, transparent);
+  --color-bezel: var(--bezel);
+  --color-overlay: var(--overlay);
+  --radius-ui: var(--ui-radius);
+}
+
+@theme static {
+  --radius: calc(0.25rem * var(--ui-radius-k));
+  --radius-xs: calc(0.125rem * var(--ui-radius-k));
+  --radius-sm: calc(0.25rem * var(--ui-radius-k));
+  --radius-md: calc(0.375rem * var(--ui-radius-k));
+  --radius-lg: calc(0.5rem * var(--ui-radius-k));
+  --radius-xl: calc(0.75rem * var(--ui-radius-k));
+  --radius-2xl: calc(1rem * var(--ui-radius-k));
+  --radius-3xl: calc(1.5rem * var(--ui-radius-k));
+}
+
+@theme reference {
+  --color-bg-base: #0a0a0a;
+  --color-bg-surface: #0f0f0f;
+  --color-bg-muted: #1a1a1a;
+  --color-bg-muted-hover: #252525;
+  --color-bg-muted-active: #2a2a2a;
+  --color-bg-elevated: #262626;
+  --color-bg-inset: #0a0a0a;
+  --color-border: #1f1f1f;
+  --color-text-primary: #ffffff;
+  --color-text-muted: #a3a3a3;
+  --color-text-faint: #525252;
+  --color-ring: #ffffff80;
+  --color-inverse: #ffffff;
+  --color-text-inverse: #0a0a0a;
+  --color-success: #34d399;
+  --color-danger: #f87171;
+  --color-warning: #fbbf24;
+  --color-info: #38bdf8;
+}
+
+:root {
+  --accent: #5677fc;
+  --ui-scale: 1;
+  --ui-radius: 8px;
+  --ui-radius-k: 1;
+  --overlay: #ffffff;
+  --bezel: #121214;
+}
+
+:root[data-theme="light"] {
+  --overlay: #000000;
+  --bezel: #d4d4d8;
+}
+
+:root,
+:root[data-theme] {
+  color-scheme: normal;
+}
+
+* {
+  user-select: none;
+  text-decoration: none;
+  list-style: none;
+}
+
+html,
+body,
+#app {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner { background: transparent; }
+::-webkit-scrollbar-thumb { background-color: color-mix(in srgb, var(--color-text-primary) 14%, transparent); background-clip: padding-box; border: 2px solid transparent; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background-color: color-mix(in srgb, var(--color-text-primary) 28%, transparent); }

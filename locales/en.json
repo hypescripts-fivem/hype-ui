@@ -1,0 +1,347 @@
+{
+  "ui": {
+    "progress": {
+      "label": "IN PROGRESS",
+      "cancel": "cancel"
+    },
+    "notify": {
+      "label": {
+        "success": "SUCCESS",
+        "error": "ERROR",
+        "info": "INFO",
+        "warning": "WARNING"
+      }
+    },
+    "settings": {
+      "title": "hype-ui settings",
+      "scope_personal": "My theme",
+      "scope_server": "Server default",
+      "using_default": "Using the server default",
+      "using_personal": "Using your own theme",
+      "use_default": "Use default theme",
+      "use_default_confirm": "Click again to switch",
+      "server_hint": "Changes here apply to every player without a theme of their own",
+      "accent": "Accent",
+      "radius": "Corners",
+      "scale": "Scale",
+      "mode": "Theme",
+      "mode_dark": "Dark",
+      "mode_light": "Light",
+      "opacity": "Opacity",
+      "sound": "Sound",
+      "style": "Style",
+      "alert_style": "Alert style",
+      "context_style": "Context style",
+      "radial_style": "Radial style",
+      "position": "Position",
+      "position_auto": "Auto (style default)",
+      "duration": "Duration",
+      "preview_btn": "Preview",
+      "cancel": "Cancel",
+      "save": "Save",
+      "tabs": {
+        "appearance": "Colour and shape",
+        "notify": "Notify",
+        "progress": "Progress",
+        "textui": "Text UI",
+        "menus": "Menus",
+        "themes": "Themes",
+        "share": "Share"
+      },
+      "radius_options": {
+        "none": "None",
+        "sm": "Small",
+        "md": "Medium",
+        "lg": "Large",
+        "custom": "Custom"
+      },
+      "preview": {
+        "sample": "Sample",
+        "sample_desc": "This is how it looks"
+      },
+      "panel_sub": "Interface settings",
+      "groups": {
+        "look": "Look",
+        "parts": "Components"
+      },
+      "tab_desc": {
+        "themes": "Changes the colours, corners and component styles in one go.",
+        "appearance": "Accent colour, surface colours, corners and scale.",
+        "notify": "Style, position and on-screen time of notifications.",
+        "progress": "Style and position of the progress bar.",
+        "textui": "Where the interaction prompt sits on screen.",
+        "menus": "Style of the alert, the context menu and the radial menu.",
+        "share": "Share your theme as a code, or bring in someone else's."
+      },
+      "themes_note": "Scale, sound, opacity, positions and durations are not touched by a theme.",
+      "custom_look": "Custom",
+      "reset_default": "Reset to default",
+      "reset_confirm": "Sure? Click again",
+      "unsaved": "You have unsaved changes.",
+      "revert": "Revert",
+      "close": "Close",
+      "cards": {
+        "surface": {
+          "title": "Surface and text",
+          "desc": "Background, border and text colours."
+        },
+        "shape": {
+          "title": "Shape",
+          "desc": "Corners, scale and opacity. Applied to every component."
+        },
+        "sound": {
+          "title": "Sound",
+          "desc": "Notification, menu and minigame sounds."
+        },
+        "style": {
+          "title": "Style",
+          "desc": "Used when a call gives no style."
+        },
+        "place": {
+          "title": "Position",
+          "desc": "Used when a call gives no position."
+        },
+        "timing": {
+          "title": "Duration",
+          "desc": "Used when a call gives no duration."
+        },
+        "dialogs": {
+          "title": "Dialogs",
+          "desc": "The confirm dialog and the context menu."
+        },
+        "wheel": {
+          "title": "Radial menu",
+          "desc": "The wheel in the middle of the screen."
+        },
+        "colors": {
+          "title": "Accent and status",
+          "desc": "The accent and the status colours used by notifications and dialogs."
+        }
+      },
+      "palette": "Palette",
+      "palette_from": "%s palette",
+      "palette_none": "Veyra default",
+      "palette_clear": "Reset to default",
+      "mode_hint": "Changing the mode resets the palette and status colours.",
+      "notify_styles": {
+        "ox": "Card, icon on the left",
+        "island": "Capsule at the top",
+        "ribbon": "GTA style ribbon",
+        "ring": "Capsule with a timer ring"
+      },
+      "progress_styles": {
+        "island": "Capsule at the top",
+        "segments": "Segmented ribbon",
+        "line": "Thin line"
+      },
+      "radial_styles": {
+        "ring": "Spaced slices, large centre",
+        "disc": "One solid disc",
+        "wheel": "Weapon wheel, name in the middle"
+      },
+      "dialog_styles": {
+        "panel": "Header strip",
+        "minimal": "Compact"
+      },
+      "themes": {
+        "veyra": {
+          "name": "Veyra",
+          "note": "The default. Same as the admin panel and the MDT."
+        },
+        "grafit": {
+          "name": "Graphite",
+          "note": "Cool slate, tight corners, capsule notifications."
+        },
+        "kehribar": {
+          "name": "Amber",
+          "note": "Warm brown tones, the GTA ribbon and the wheel."
+        },
+        "orman": {
+          "name": "Forest",
+          "note": "Green-tinted black, soft wide corners."
+        },
+        "bordo": {
+          "name": "Wine",
+          "note": "Wine red, notifications with a timer ring."
+        },
+        "gece": {
+          "name": "Midnight",
+          "note": "Navy ground, teal accent."
+        },
+        "murekkep": {
+          "name": "Ink",
+          "note": "Pure black, no corners, signal orange."
+        },
+        "zeytin": {
+          "name": "Olive",
+          "note": "Khaki and earth tones, plain."
+        },
+        "kagit": {
+          "name": "Paper",
+          "note": "Light. Warm paper and terracotta."
+        },
+        "kar": {
+          "name": "Snow",
+          "note": "Light. White ground and cobalt."
+        }
+      },
+      "mode_tag": {
+        "dark": "Dark",
+        "light": "Light"
+      },
+      "share": {
+        "export_title": "Export",
+        "export_desc": "The code of the theme being edited. Copy it and share it.",
+        "copy": "Copy",
+        "copied": "Copied",
+        "import_title": "Import",
+        "import_desc": "Paste a theme code. It is only previewed until you save.",
+        "placeholder": "hypeui1:...",
+        "apply": "Apply",
+        "everything": "Also take positions, durations and scale",
+        "everything_desc": "When off, only the colours, corners and styles come over.",
+        "error": "This is not a valid theme code.",
+        "done": "Theme applied. Save to keep it."
+      },
+      "color_groups": {
+        "background": "Background",
+        "text": "Text"
+      },
+      "status_reset": "Reset to default",
+      "colors": {
+        "accent": {
+          "name": "Accent",
+          "desc": "Buttons, selected items, progress fills"
+        },
+        "success": {
+          "name": "Success",
+          "desc": "Confirmations and completed steps"
+        },
+        "warning": {
+          "name": "Warning",
+          "desc": "Cautions and pending states"
+        },
+        "danger": {
+          "name": "Error",
+          "desc": "Failures and destructive actions"
+        },
+        "info": {
+          "name": "Info",
+          "desc": "Informational notifications"
+        },
+        "base": {
+          "name": "Ground",
+          "desc": "The lowest layer of every window"
+        },
+        "surface": {
+          "name": "Surface",
+          "desc": "Cards, menus and notifications"
+        },
+        "muted": {
+          "name": "Fill",
+          "desc": "Fields, tracks and idle items"
+        },
+        "mutedHover": {
+          "name": "Fill (hover)",
+          "desc": "Hovered and pressed items"
+        },
+        "border": {
+          "name": "Border",
+          "desc": "Frames and dividers"
+        },
+        "text": {
+          "name": "Text",
+          "desc": "Headings and body text"
+        },
+        "textMuted": {
+          "name": "Secondary text",
+          "desc": "Descriptions and labels"
+        },
+        "textFaint": {
+          "name": "Faint text",
+          "desc": "Hints and minor details"
+        }
+      },
+      "saved": "Saved"
+    },
+    "alert": {
+      "confirm": "Confirm",
+      "cancel": "Cancel"
+    },
+    "context": {
+      "back": "Back"
+    },
+    "radial": {
+      "back": "Back",
+      "close": "Close",
+      "more": "More"
+    },
+    "menu": {
+      "keys": {
+        "navigate": "Navigate",
+        "scroll": "Scroll",
+        "select": "Select",
+        "close": "Close"
+      }
+    },
+    "input": {
+      "submit": "Submit",
+      "cancel": "Cancel",
+      "required": "This field is required",
+      "too_short": "At least %s characters"
+    },
+    "minigame": {
+      "success": "Success",
+      "failed": "Failed",
+      "circleProgress": {
+        "title": "Skill check",
+        "sub": "Picking the lock",
+        "hint": "Press %s while the needle is in the zone"
+      },
+      "keyCircle": {
+        "title": "Key circle",
+        "sub": "Connecting",
+        "hint": "Press the letter before the ring closes"
+      },
+      "keySpam": {
+        "title": "Force it",
+        "sub": "Breaking the door",
+        "hint": "Press %s as fast as you can",
+        "seconds": "%s s",
+        "power": "Power"
+      },
+      "numberSlide": {
+        "title": "Number slide",
+        "sub": "Matching the signal",
+        "hint": "Press %s–%s when the number reaches the zone"
+      },
+      "pathFind": {
+        "title": "Path find",
+        "sub": "Connecting the circuit",
+        "hint": "Click the points in order, starting at 1"
+      },
+      "lightsOut": {
+        "title": "Lights out",
+        "sub": "Safe panel",
+        "hint": "A click flips a square and its neighbours",
+        "moves": "%s moves"
+      },
+      "untangle": {
+        "title": "Untangle",
+        "sub": "Sorting the cables",
+        "hint": "Drag the points so no lines cross",
+        "crossing": "%s lines crossing"
+      },
+      "wordWiz": {
+        "title": "Word wiz",
+        "sub": "Crack the code · 5 letters",
+        "hint": "Type, %s to guess · green = right spot, yellow = in the word"
+      }
+    }
+  },
+  "no_permission": "You do not have permission to open the settings.",
+  "theme_save_failed": "Could not save your theme. Wait a moment and try again.",
+  "ui_not_ready": "UI not loaded yet.",
+  "radial_open": "Open radial menu (hype-ui)",
+  "cancel_progress": "Cancel progress"
+}
