@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="tebex/thumbnail-1920x1080.png" alt="hype-ui" width="100%">
+<img src=".github/assets/thumbnail-1920x1080.png" alt="hype-ui" width="100%">
 
 # hype-ui
 
