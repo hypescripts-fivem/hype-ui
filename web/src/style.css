@@ -84,3 +84,5 @@ body,
 ::-webkit-scrollbar-corner { background: transparent; }
 ::-webkit-scrollbar-thumb { background-color: color-mix(in srgb, var(--color-text-primary) 14%, transparent); background-clip: padding-box; border: 2px solid transparent; border-radius: 999px; }
 ::-webkit-scrollbar-thumb:hover { background-color: color-mix(in srgb, var(--color-text-primary) 28%, transparent); }
+
+*, *::before, *::after { outline: none !important; }

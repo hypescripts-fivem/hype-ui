@@ -1,0 +1,347 @@
+{
+  "ui": {
+    "progress": {
+      "label": "进行中",
+      "cancel": "取消"
+    },
+    "notify": {
+      "label": {
+        "success": "成功",
+        "error": "错误",
+        "info": "信息",
+        "warning": "警告"
+      }
+    },
+    "settings": {
+      "title": "hype-ui 设置",
+      "scope_personal": "我的主题",
+      "scope_server": "服务器默认",
+      "using_default": "正在使用服务器默认主题",
+      "using_personal": "正在使用你自己的主题",
+      "use_default": "使用默认主题",
+      "use_default_confirm": "再次点击以切换",
+      "server_hint": "此处的更改将应用于所有没有自定义主题的玩家",
+      "accent": "强调色",
+      "radius": "圆角",
+      "scale": "缩放",
+      "mode": "主题",
+      "mode_dark": "深色",
+      "mode_light": "浅色",
+      "opacity": "不透明度",
+      "sound": "声音",
+      "style": "样式",
+      "alert_style": "警告样式",
+      "context_style": "上下文样式",
+      "radial_style": "轮盘样式",
+      "position": "位置",
+      "position_auto": "自动（样式默认）",
+      "duration": "时长",
+      "preview_btn": "预览",
+      "cancel": "取消",
+      "save": "保存",
+      "tabs": {
+        "appearance": "颜色与形状",
+        "notify": "通知",
+        "progress": "进度",
+        "textui": "文字提示",
+        "menus": "菜单",
+        "themes": "主题",
+        "share": "分享"
+      },
+      "radius_options": {
+        "none": "无",
+        "sm": "小",
+        "md": "中",
+        "lg": "大",
+        "custom": "自定义"
+      },
+      "preview": {
+        "sample": "示例",
+        "sample_desc": "效果如下"
+      },
+      "panel_sub": "界面设置",
+      "groups": {
+        "look": "外观",
+        "parts": "组件"
+      },
+      "tab_desc": {
+        "themes": "一键更改颜色、圆角和组件样式。",
+        "appearance": "强调色、表面颜色、圆角和缩放。",
+        "notify": "通知的样式、位置和屏幕显示时间。",
+        "progress": "进度条的样式和位置。",
+        "textui": "交互提示在屏幕上的位置。",
+        "menus": "警告框、上下文菜单和轮盘菜单的样式。",
+        "share": "将你的主题分享为代码，或导入他人的主题。"
+      },
+      "themes_note": "主题不会改变缩放、声音、不透明度、位置和时长。",
+      "custom_look": "自定义",
+      "reset_default": "恢复默认",
+      "reset_confirm": "确定吗？再次点击",
+      "unsaved": "你有未保存的更改。",
+      "revert": "还原",
+      "close": "关闭",
+      "cards": {
+        "surface": {
+          "title": "表面与文字",
+          "desc": "背景、边框和文字颜色。"
+        },
+        "shape": {
+          "title": "形状",
+          "desc": "圆角、缩放和不透明度。应用于所有组件。"
+        },
+        "sound": {
+          "title": "声音",
+          "desc": "通知、菜单和小游戏的声音。"
+        },
+        "style": {
+          "title": "样式",
+          "desc": "调用未指定样式时使用。"
+        },
+        "place": {
+          "title": "位置",
+          "desc": "调用未指定位置时使用。"
+        },
+        "timing": {
+          "title": "时长",
+          "desc": "调用未指定时长时使用。"
+        },
+        "dialogs": {
+          "title": "对话框",
+          "desc": "确认对话框和上下文菜单。"
+        },
+        "wheel": {
+          "title": "轮盘菜单",
+          "desc": "屏幕中央的轮盘。"
+        },
+        "colors": {
+          "title": "强调色与状态",
+          "desc": "强调色，以及通知和对话框使用的状态颜色。"
+        }
+      },
+      "palette": "调色板",
+      "palette_from": "%s 调色板",
+      "palette_none": "Veyra 默认",
+      "palette_clear": "恢复默认",
+      "mode_hint": "切换模式会重置调色板和状态颜色。",
+      "notify_styles": {
+        "ox": "卡片，图标在左侧",
+        "island": "顶部胶囊",
+        "ribbon": "GTA 风格丝带",
+        "ring": "带计时圆环的胶囊"
+      },
+      "progress_styles": {
+        "island": "顶部胶囊",
+        "segments": "分段丝带",
+        "line": "细线"
+      },
+      "radial_styles": {
+        "ring": "分隔扇区，大中心",
+        "disc": "单个实心圆盘",
+        "wheel": "武器轮盘，名称在中间"
+      },
+      "dialog_styles": {
+        "panel": "标题栏",
+        "minimal": "紧凑"
+      },
+      "themes": {
+        "veyra": {
+          "name": "Veyra",
+          "note": "默认主题。与管理面板和 MDT 相同。"
+        },
+        "grafit": {
+          "name": "石墨",
+          "note": "冷色板岩，紧凑圆角，胶囊通知。"
+        },
+        "kehribar": {
+          "name": "琥珀",
+          "note": "暖棕色调，GTA 丝带和轮盘。"
+        },
+        "orman": {
+          "name": "森林",
+          "note": "泛绿的黑色，柔和的大圆角。"
+        },
+        "bordo": {
+          "name": "酒红",
+          "note": "酒红色，带计时圆环的通知。"
+        },
+        "gece": {
+          "name": "午夜",
+          "note": "藏青底色，青绿色强调。"
+        },
+        "murekkep": {
+          "name": "墨黑",
+          "note": "纯黑，无圆角，信号橙。"
+        },
+        "zeytin": {
+          "name": "橄榄",
+          "note": "卡其与大地色调，朴素。"
+        },
+        "kagit": {
+          "name": "纸张",
+          "note": "浅色。暖色纸张与陶土色。"
+        },
+        "kar": {
+          "name": "雪白",
+          "note": "浅色。白色底与钴蓝。"
+        }
+      },
+      "mode_tag": {
+        "dark": "深色",
+        "light": "浅色"
+      },
+      "share": {
+        "export_title": "导出",
+        "export_desc": "当前编辑主题的代码。复制后即可分享。",
+        "copy": "复制",
+        "copied": "已复制",
+        "import_title": "导入",
+        "import_desc": "粘贴主题代码。保存前仅作预览。",
+        "placeholder": "hypeui1:...",
+        "apply": "应用",
+        "everything": "同时导入位置、时长和缩放",
+        "everything_desc": "关闭时，仅导入颜色、圆角和样式。",
+        "error": "这不是有效的主题代码。",
+        "done": "主题已应用。保存以保留。"
+      },
+      "color_groups": {
+        "background": "背景",
+        "text": "文字"
+      },
+      "status_reset": "恢复默认",
+      "colors": {
+        "accent": {
+          "name": "强调色",
+          "desc": "按钮、选中项、进度填充"
+        },
+        "success": {
+          "name": "成功",
+          "desc": "确认和已完成的步骤"
+        },
+        "warning": {
+          "name": "警告",
+          "desc": "提醒和待处理状态"
+        },
+        "danger": {
+          "name": "错误",
+          "desc": "失败和破坏性操作"
+        },
+        "info": {
+          "name": "信息",
+          "desc": "信息类通知"
+        },
+        "base": {
+          "name": "底色",
+          "desc": "每个窗口的最底层"
+        },
+        "surface": {
+          "name": "表面",
+          "desc": "卡片、菜单和通知"
+        },
+        "muted": {
+          "name": "填充",
+          "desc": "输入框、轨道和空闲项"
+        },
+        "mutedHover": {
+          "name": "填充（悬停）",
+          "desc": "悬停和按下的项目"
+        },
+        "border": {
+          "name": "边框",
+          "desc": "边框和分隔线"
+        },
+        "text": {
+          "name": "文字",
+          "desc": "标题和正文"
+        },
+        "textMuted": {
+          "name": "次要文字",
+          "desc": "描述和标签"
+        },
+        "textFaint": {
+          "name": "淡色文字",
+          "desc": "提示和次要细节"
+        }
+      },
+      "saved": "已保存"
+    },
+    "alert": {
+      "confirm": "确认",
+      "cancel": "取消"
+    },
+    "context": {
+      "back": "返回"
+    },
+    "radial": {
+      "back": "返回",
+      "close": "关闭",
+      "more": "更多"
+    },
+    "menu": {
+      "keys": {
+        "navigate": "导航",
+        "scroll": "滚动",
+        "select": "选择",
+        "close": "关闭"
+      }
+    },
+    "input": {
+      "submit": "提交",
+      "cancel": "取消",
+      "required": "此项为必填",
+      "too_short": "至少 %s 个字符"
+    },
+    "minigame": {
+      "success": "成功",
+      "failed": "失败",
+      "circleProgress": {
+        "title": "技能检定",
+        "sub": "正在撬锁",
+        "hint": "指针在区域内时按 %s"
+      },
+      "keyCircle": {
+        "title": "按键圆环",
+        "sub": "正在连接",
+        "hint": "在圆环闭合前按下字母"
+      },
+      "keySpam": {
+        "title": "强行突破",
+        "sub": "正在破门",
+        "hint": "尽可能快地连按 %s",
+        "seconds": "%s 秒",
+        "power": "力量"
+      },
+      "numberSlide": {
+        "title": "数字滑动",
+        "sub": "正在匹配信号",
+        "hint": "数字到达区域时按 %s–%s"
+      },
+      "pathFind": {
+        "title": "寻路",
+        "sub": "正在连接电路",
+        "hint": "从 1 开始，按顺序点击各点"
+      },
+      "lightsOut": {
+        "title": "熄灯",
+        "sub": "保险箱面板",
+        "hint": "点击会翻转该方格及其相邻方格",
+        "moves": "%s 步"
+      },
+      "untangle": {
+        "title": "解开缠绕",
+        "sub": "正在整理线缆",
+        "hint": "拖动各点，使线条互不交叉",
+        "crossing": "%s 条线交叉"
+      },
+      "wordWiz": {
+        "title": "猜词高手",
+        "sub": "破解密码 · 5 个字母",
+        "hint": "输入后按 %s 提交 · 绿色 = 位置正确，黄色 = 单词中有此字母"
+      }
+    }
+  },
+  "no_permission": "你没有打开设置的权限。",
+  "theme_save_failed": "无法保存你的主题。请稍候再试。",
+  "ui_not_ready": "UI 尚未加载。",
+  "radial_open": "打开轮盘菜单 (hype-ui)",
+  "cancel_progress": "取消进度"
+}

@@ -87,7 +87,7 @@ local function pick(game, data, id)
         title = str(data.title, 200),
         description = str(data.description, 200),
         keys = strList(data.keys or data.inputs),
-        words = strList(data.words),
+        words = strList(data.words or (game == 'wordWiz' and not (type(data.difficulty) == 'table' and data.difficulty.words) and Config.WordWizWords or nil)),
         key = str(data.key, 8),
     }
 end

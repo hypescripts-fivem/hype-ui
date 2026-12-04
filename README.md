@@ -4,18 +4,21 @@
 
 # hype-ui
 
-**A standalone UI kit for FiveM**
+**Free UI kit for FiveM**
 
 Notifications, progress bars, text UI, alert and input dialogs, context and list menus, a radial wheel and eight minigames
-in one resource. Every export also takes the ox_lib data shape, and the whole look is set from an in-game panel.
+in one resource. Every export takes the ox_lib data shape, and the whole look is set from an in-game panel.
 
 ![FiveM](https://img.shields.io/badge/FiveM-cerulean-f40552?style=flat-square)
 ![Lua](https://img.shields.io/badge/Lua-5.4-2c2d72?style=flat-square&logo=lua)
-![Framework](https://img.shields.io/badge/framework-standalone-5677fc?style=flat-square)
+![Framework](https://img.shields.io/badge/framework-standalone-3b82f6?style=flat-square)
+![Languages](https://img.shields.io/badge/languages-10-a855f7?style=flat-square)
 ![Version](https://img.shields.io/badge/version-1.0.0-22c55e?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-eab308?style=flat-square)
 
-[Features](#features) · [Installation](#installation) · [Configuration](#configuration) · [Controls](#controls) · [Developers](#developers)
+[Features](#features) · [Screenshots](#screenshots) · [Installation](#installation) · [Configuration](#configuration) · [Controls](#controls) · [Developers](#developers)
+
+▶️ [Watch the trailer](https://youtu.be/VYjz-K_N6Sw)
 
 </div>
 
@@ -43,8 +46,114 @@ This project is free and will stay that way. If it saved you some time and you'd
 | **Theme panel** | `/hypeui` opens ten ready-made themes and every setting: accent and surface colours, corners, scale, opacity, sound and each component's style, position and duration, all previewed live. Themes can be shared as a code. |
 | **Player themes** | Players can save a theme of their own on top of the server default and go back to it with one button. Can be turned off in the config. |
 | **Per-component toggles** | Turn off any component you don't use. Its exports warn once and do nothing, so other scripts keep working. |
+| **10 languages** | English, Turkish, German, Spanish, French, Portuguese, Arabic, Chinese, Hindi and Bengali. |
 
-**Look**
+## Screenshots
+
+<table>
+  <tr>
+    <td colspan="2" align="center">
+      <img src=".github/assets/screenshots/settings.png" alt="Theme panel"><br>
+      <sub>Theme panel with live preview</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/notify-ox.png" alt="Notify: ox"><br>
+      <sub>Notify: ox</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/notify-island.png" alt="Notify: island"><br>
+      <sub>Notify: island</sub><br><br>
+      <img src=".github/assets/screenshots/notify-ribbon.png" alt="Notify: ribbon"><br>
+      <sub>Notify: ribbon</sub><br><br>
+      <img src=".github/assets/screenshots/notify-ring.png" alt="Notify: ring" width="60%"><br>
+      <sub>Notify: ring</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/progress-island.png" alt="Progress: island"><br>
+      <sub>Progress: island</sub><br><br>
+      <img src=".github/assets/screenshots/progress-segments.png" alt="Progress: segments"><br>
+      <sub>Progress: segments</sub><br><br>
+      <img src=".github/assets/screenshots/progress-line.png" alt="Progress: line"><br>
+      <sub>Progress: line</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/textui.png" alt="Text UI" width="70%"><br>
+      <sub>Text UI</sub><br><br>
+      <img src=".github/assets/screenshots/alert.png" alt="Alert dialog"><br>
+      <sub>Alert dialog</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/input.png" alt="Input dialog"><br>
+      <sub>Input dialog</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/menu.png" alt="List menu"><br>
+      <sub>List menu</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/context.png" alt="Context menu"><br>
+      <sub>Context menu with metadata</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src=".github/assets/screenshots/radial.png" alt="Radial menu"><br>
+      <sub>Radial menu</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Minigames</b></summary>
+
+<table>
+  <tr>
+    <td width="25%" align="center">
+      <img src=".github/assets/screenshots/minigame-circleProgress.png" alt="Skill check"><br>
+      <sub>Skill check</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src=".github/assets/screenshots/minigame-keyCircle.png" alt="Key circle"><br>
+      <sub>Key circle</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src=".github/assets/screenshots/minigame-keySpam.png" alt="Key spam"><br>
+      <sub>Key spam</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src=".github/assets/screenshots/minigame-numberSlide.png" alt="Number slide"><br>
+      <sub>Number slide</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" align="center">
+      <img src=".github/assets/screenshots/minigame-pathFind.png" alt="Path find"><br>
+      <sub>Path find</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src=".github/assets/screenshots/minigame-lightsOut.png" alt="Lights out"><br>
+      <sub>Lights out</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src=".github/assets/screenshots/minigame-untangle.png" alt="Untangle"><br>
+      <sub>Untangle</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src=".github/assets/screenshots/minigame-wordWiz.png" alt="Word wiz"><br>
+      <sub>Word wiz</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+**Styles**
 
 | Component | Styles |
 | --- | --- |
@@ -59,16 +168,19 @@ This project is free and will stay that way. If it saved you some time and you'd
 | Type | Supported | Notes |
 | --- | --- | --- |
 | Required | [`ox_lib`](https://github.com/overextended/ox_lib/releases/latest) | The only dependency |
-| Framework | Any | Standalone, no framework needed |
+| Framework | Any | Standalone, works with ESX, QBCore, Qbox or no framework |
 
 ## Installation
 
-**1. Download** or clone this repository and place it in your `resources` folder. It ships with a built `web/dist`, so there is nothing to build.
+> [!IMPORTANT]
+> Start `hype-ui` after `ox_lib`. The resource ships with a built `web/dist`, so there is nothing to build.
 
-**2. Start it** in `server.cfg`, after `ox_lib`:
+**1. Download** the [latest release](https://github.com/hypescripts-fivem/hype-ui) and place it in your `resources` folder.
+
+**2. Start it** in `server.cfg`:
 
 ```cfg
-setr ox:locale "en"     # en, tr
+setr ox:locale "en"     # en, tr, de, es, fr, pt, ar, zh, hi, bn
 
 ensure ox_lib
 ensure hype-ui
@@ -80,7 +192,18 @@ ensure hype-ui
 add_ace group.admin hype-ui.admin allow
 ```
 
-**4. Rebuilding** (only if you change `web/src`): `cd web && pnpm i && pnpm build` (node 26, pnpm 12).
+<details>
+<summary><b>4. Rebuilding the UI</b> (only if you change <code>web/src</code>)</summary>
+
+```sh
+cd web
+pnpm i
+pnpm build
+```
+
+Node 26 and pnpm 12.
+
+</details>
 
 ## Configuration
 
@@ -146,10 +269,24 @@ end
 TriggerClientEvent('hype-ui:notify', source, { type = 'info', title = 'Payday', description = '$1,250 deposited' })
 ```
 
+Per-component guides live in [`docs/`](docs).
+
+## More free scripts
+
+| Script | Link |
+| --- | --- |
+| MDT (police) | [hype-mdt-demo](https://github.com/hypescripts-fivem/hype-mdt-demo) |
+| Radio | [hype-radio](https://github.com/hypescripts-fivem/hype-radio) |
+| GPS | [hype-gps](https://github.com/hypescripts-fivem/hype-gps) |
+| Dispatch | [hype-dispatch](https://github.com/hypescripts-fivem/hype-dispatch) |
+| Bodycam | [hype-bodycam](https://github.com/hypescripts-fivem/hype-bodycam) |
+| Detector | [hype-dedector](https://github.com/hypescripts-fivem/hype-dedector) |
+| CCTV / Camera | [hype-camera](https://github.com/hypescripts-fivem/hype-camera) |
+
 ## License
 
 Free and open source, released under the [MIT License](LICENSE).
 
 <div align="center">
-<sub>Made by <b>HypeScripts</b></sub>
+<sub>Made by <b>HypeScripts</b> · <a href="https://hypescripts.net">hypescripts.net</a></sub>
 </div>

@@ -76,9 +76,17 @@ function keyList(value: unknown): string[] {
   return value.filter((k): k is string => typeof k === 'string' && /^[a-z0-9]$/i.test(k)).map((k) => k.toUpperCase())
 }
 
+const TURKISH = /[çğıöşüÇĞİÖŞÜ]/
+
+export const upperWord = (s: string, turkish: boolean) => s.toLocaleUpperCase(turkish ? 'tr-TR' : 'en-US')
+
+export const isTurkishList = (words: string[]) => words.some((w) => TURKISH.test(w))
+
 function wordList(value: unknown): string[] {
   if (!Array.isArray(value)) return []
-  return value.filter((w): w is string => typeof w === 'string' && /^[a-z]{5}$/i.test(w)).map((w) => w.toUpperCase())
+  const words = value.filter((w): w is string => typeof w === 'string' && /^[a-zçğıöşüİ]{5}$/i.test(w.normalize('NFC')))
+  const turkish = isTurkishList(words)
+  return words.map((w) => upperWord(w.normalize('NFC'), turkish))
 }
 
 function preset<G extends MinigameName>(game: G, level: number): Settings[G] {

@@ -1,0 +1,347 @@
+{
+  "ui": {
+    "progress": {
+      "label": "EN COURS",
+      "cancel": "annuler"
+    },
+    "notify": {
+      "label": {
+        "success": "SUCCÈS",
+        "error": "ERREUR",
+        "info": "INFO",
+        "warning": "ATTENTION"
+      }
+    },
+    "settings": {
+      "title": "Paramètres hype-ui",
+      "scope_personal": "Mon thème",
+      "scope_server": "Défaut du serveur",
+      "using_default": "Le défaut du serveur est utilisé",
+      "using_personal": "Ton propre thème est utilisé",
+      "use_default": "Utiliser le thème par défaut",
+      "use_default_confirm": "Clique à nouveau pour changer",
+      "server_hint": "Les changements ici s'appliquent à tous les joueurs sans thème personnel",
+      "accent": "Accent",
+      "radius": "Coins",
+      "scale": "Échelle",
+      "mode": "Thème",
+      "mode_dark": "Sombre",
+      "mode_light": "Clair",
+      "opacity": "Opacité",
+      "sound": "Son",
+      "style": "Style",
+      "alert_style": "Style d'alerte",
+      "context_style": "Style contextuel",
+      "radial_style": "Style radial",
+      "position": "Position",
+      "position_auto": "Auto (défaut du style)",
+      "duration": "Durée",
+      "preview_btn": "Aperçu",
+      "cancel": "Annuler",
+      "save": "Enregistrer",
+      "tabs": {
+        "appearance": "Couleur et forme",
+        "notify": "Notifications",
+        "progress": "Progression",
+        "textui": "Texte UI",
+        "menus": "Menus",
+        "themes": "Thèmes",
+        "share": "Partager"
+      },
+      "radius_options": {
+        "none": "Aucun",
+        "sm": "Petit",
+        "md": "Moyen",
+        "lg": "Grand",
+        "custom": "Perso"
+      },
+      "preview": {
+        "sample": "Exemple",
+        "sample_desc": "Voici le rendu"
+      },
+      "panel_sub": "Paramètres de l'interface",
+      "groups": {
+        "look": "Apparence",
+        "parts": "Composants"
+      },
+      "tab_desc": {
+        "themes": "Change les couleurs, les coins et les styles des composants d'un coup.",
+        "appearance": "Couleur d'accent, couleurs de surface, coins et échelle.",
+        "notify": "Style, position et durée d'affichage des notifications.",
+        "progress": "Style et position de la barre de progression.",
+        "textui": "Où s'affiche l'invite d'interaction à l'écran.",
+        "menus": "Style de l'alerte, du menu contextuel et du menu radial.",
+        "share": "Partage ton thème sous forme de code, ou importe celui d'un autre."
+      },
+      "themes_note": "L'échelle, le son, l'opacité, les positions et les durées ne sont pas modifiés par un thème.",
+      "custom_look": "Perso",
+      "reset_default": "Rétablir par défaut",
+      "reset_confirm": "Sûr ? Clique à nouveau",
+      "unsaved": "Tu as des modifications non enregistrées.",
+      "revert": "Annuler les changements",
+      "close": "Fermer",
+      "cards": {
+        "surface": {
+          "title": "Surface et texte",
+          "desc": "Couleurs de fond, de bordure et de texte."
+        },
+        "shape": {
+          "title": "Forme",
+          "desc": "Coins, échelle et opacité. Appliqué à tous les composants."
+        },
+        "sound": {
+          "title": "Son",
+          "desc": "Sons des notifications, des menus et des mini-jeux."
+        },
+        "style": {
+          "title": "Style",
+          "desc": "Utilisé quand un appel ne précise pas de style."
+        },
+        "place": {
+          "title": "Position",
+          "desc": "Utilisé quand un appel ne précise pas de position."
+        },
+        "timing": {
+          "title": "Durée",
+          "desc": "Utilisé quand un appel ne précise pas de durée."
+        },
+        "dialogs": {
+          "title": "Dialogues",
+          "desc": "La fenêtre de confirmation et le menu contextuel."
+        },
+        "wheel": {
+          "title": "Menu radial",
+          "desc": "La roue au milieu de l'écran."
+        },
+        "colors": {
+          "title": "Accent et statuts",
+          "desc": "L'accent et les couleurs de statut utilisées par les notifications et les dialogues."
+        }
+      },
+      "palette": "Palette",
+      "palette_from": "Palette %s",
+      "palette_none": "Défaut Veyra",
+      "palette_clear": "Rétablir par défaut",
+      "mode_hint": "Changer le mode réinitialise la palette et les couleurs de statut.",
+      "notify_styles": {
+        "ox": "Carte, icône à gauche",
+        "island": "Capsule en haut",
+        "ribbon": "Bandeau style GTA",
+        "ring": "Capsule avec anneau de minuterie"
+      },
+      "progress_styles": {
+        "island": "Capsule en haut",
+        "segments": "Bandeau segmenté",
+        "line": "Ligne fine"
+      },
+      "radial_styles": {
+        "ring": "Parts espacées, grand centre",
+        "disc": "Un disque plein",
+        "wheel": "Roue d'armes, nom au centre"
+      },
+      "dialog_styles": {
+        "panel": "Bandeau d'en-tête",
+        "minimal": "Compact"
+      },
+      "themes": {
+        "veyra": {
+          "name": "Veyra",
+          "note": "Le thème par défaut. Identique au panneau admin et au MDT."
+        },
+        "grafit": {
+          "name": "Graphite",
+          "note": "Ardoise froide, coins serrés, notifications en capsule."
+        },
+        "kehribar": {
+          "name": "Ambre",
+          "note": "Tons bruns chauds, le bandeau GTA et la roue."
+        },
+        "orman": {
+          "name": "Forêt",
+          "note": "Noir teinté de vert, coins larges et doux."
+        },
+        "bordo": {
+          "name": "Bordeaux",
+          "note": "Rouge bordeaux, notifications avec anneau de minuterie."
+        },
+        "gece": {
+          "name": "Minuit",
+          "note": "Fond bleu marine, accent turquoise."
+        },
+        "murekkep": {
+          "name": "Encre",
+          "note": "Noir pur, sans coins, orange signal."
+        },
+        "zeytin": {
+          "name": "Olive",
+          "note": "Kaki et tons terreux, sobre."
+        },
+        "kagit": {
+          "name": "Papier",
+          "note": "Clair. Papier chaud et terracotta."
+        },
+        "kar": {
+          "name": "Neige",
+          "note": "Clair. Fond blanc et bleu cobalt."
+        }
+      },
+      "mode_tag": {
+        "dark": "Sombre",
+        "light": "Clair"
+      },
+      "share": {
+        "export_title": "Exporter",
+        "export_desc": "Le code du thème en cours de modification. Copie-le et partage-le.",
+        "copy": "Copier",
+        "copied": "Copié",
+        "import_title": "Importer",
+        "import_desc": "Colle un code de thème. Il reste en aperçu tant que tu n'enregistres pas.",
+        "placeholder": "hypeui1:...",
+        "apply": "Appliquer",
+        "everything": "Reprendre aussi positions, durées et échelle",
+        "everything_desc": "Désactivé, seuls les couleurs, les coins et les styles sont repris.",
+        "error": "Ce code de thème n'est pas valide.",
+        "done": "Thème appliqué. Enregistre pour le garder."
+      },
+      "color_groups": {
+        "background": "Arrière-plan",
+        "text": "Texte"
+      },
+      "status_reset": "Rétablir par défaut",
+      "colors": {
+        "accent": {
+          "name": "Accent",
+          "desc": "Boutons, éléments sélectionnés, remplissages de progression"
+        },
+        "success": {
+          "name": "Succès",
+          "desc": "Confirmations et étapes terminées"
+        },
+        "warning": {
+          "name": "Avertissement",
+          "desc": "Mises en garde et états en attente"
+        },
+        "danger": {
+          "name": "Erreur",
+          "desc": "Échecs et actions destructrices"
+        },
+        "info": {
+          "name": "Info",
+          "desc": "Notifications informatives"
+        },
+        "base": {
+          "name": "Fond",
+          "desc": "La couche la plus basse de chaque fenêtre"
+        },
+        "surface": {
+          "name": "Surface",
+          "desc": "Cartes, menus et notifications"
+        },
+        "muted": {
+          "name": "Remplissage",
+          "desc": "Champs, pistes et éléments inactifs"
+        },
+        "mutedHover": {
+          "name": "Remplissage (survol)",
+          "desc": "Éléments survolés et pressés"
+        },
+        "border": {
+          "name": "Bordure",
+          "desc": "Cadres et séparateurs"
+        },
+        "text": {
+          "name": "Texte",
+          "desc": "Titres et texte courant"
+        },
+        "textMuted": {
+          "name": "Texte secondaire",
+          "desc": "Descriptions et libellés"
+        },
+        "textFaint": {
+          "name": "Texte discret",
+          "desc": "Astuces et détails mineurs"
+        }
+      },
+      "saved": "Enregistré"
+    },
+    "alert": {
+      "confirm": "Confirmer",
+      "cancel": "Annuler"
+    },
+    "context": {
+      "back": "Retour"
+    },
+    "radial": {
+      "back": "Retour",
+      "close": "Fermer",
+      "more": "Plus"
+    },
+    "menu": {
+      "keys": {
+        "navigate": "Naviguer",
+        "scroll": "Défiler",
+        "select": "Choisir",
+        "close": "Fermer"
+      }
+    },
+    "input": {
+      "submit": "Valider",
+      "cancel": "Annuler",
+      "required": "Ce champ est obligatoire",
+      "too_short": "Au moins %s caractères"
+    },
+    "minigame": {
+      "success": "Réussi",
+      "failed": "Échoué",
+      "circleProgress": {
+        "title": "Test d'habileté",
+        "sub": "Crochetage de la serrure",
+        "hint": "Appuie sur %s quand l'aiguille est dans la zone"
+      },
+      "keyCircle": {
+        "title": "Cercle de touches",
+        "sub": "Connexion",
+        "hint": "Appuie sur la lettre avant que l'anneau se ferme"
+      },
+      "keySpam": {
+        "title": "Forcer",
+        "sub": "Enfoncer la porte",
+        "hint": "Appuie sur %s aussi vite que possible",
+        "seconds": "%s s",
+        "power": "Puissance"
+      },
+      "numberSlide": {
+        "title": "Curseur numérique",
+        "sub": "Calage du signal",
+        "hint": "Appuie sur %s–%s quand le nombre atteint la zone"
+      },
+      "pathFind": {
+        "title": "Tracé du chemin",
+        "sub": "Connexion du circuit",
+        "hint": "Clique les points dans l'ordre, en commençant par 1"
+      },
+      "lightsOut": {
+        "title": "Lights out",
+        "sub": "Panneau sécurisé",
+        "hint": "Un clic inverse une case et ses voisines",
+        "moves": "%s coups"
+      },
+      "untangle": {
+        "title": "Démêler",
+        "sub": "Tri des câbles",
+        "hint": "Déplace les points pour qu'aucune ligne ne se croise",
+        "crossing": "%s lignes qui se croisent"
+      },
+      "wordWiz": {
+        "title": "Mot magique",
+        "sub": "Craque le code · 5 lettres",
+        "hint": "Tape, %s pour deviner · vert = bonne place, jaune = dans le mot"
+      }
+    }
+  },
+  "no_permission": "Tu n'as pas la permission d'ouvrir les paramètres.",
+  "theme_save_failed": "Impossible d'enregistrer ton thème. Patiente un instant et réessaie.",
+  "ui_not_ready": "Interface pas encore chargée.",
+  "radial_open": "Ouvrir le menu radial (hype-ui)",
+  "cancel_progress": "Annuler la progression"
+}

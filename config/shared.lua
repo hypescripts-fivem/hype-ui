@@ -1,6 +1,6 @@
 Config = {}
 
-Config.Debug = false
+Config.Debug = true
 
 Config.SettingsCommand = 'hypeui'
 
@@ -18,4 +18,14 @@ Config.Components = {
     radial = true,
     menu = true,
     minigames = true,
+}
+
+-- Word Wiz answers: exactly 5 letters each, Turkish letters (Ç Ğ İ I Ö Ş Ü) allowed; empty = built-in English list
+-- A call can still pass its own list with { words = { ... } }
+Config.WordWizWords = {
+    'KALEM', 'KAPAK', 'ARABA', 'BALIK', 'ÇANTA', 'DEMİR', 'ELMAS', 'FENER',
+    'GÜNEŞ', 'KİLİT', 'KÖPEK', 'LİMON', 'POLİS', 'RADYO', 'SİLAH', 'ŞEKER',
+    'TABAK', 'KASAP', 'ÇEKİÇ', 'BIÇAK', 'KUMAR', 'ALTIN', 'KAYIT', 'ŞİFRE',
+    'BOMBA', 'TÜFEK', 'ÇELİK', 'KABLO', 'DOLAR', 'BANKA', 'HESAP', 'KÖPRÜ',
+    'LİMAN', 'PİLOT', 'MOTOR', 'KOLYE', 'YÜZÜK', 'KASKO', 'DÜMEN', 'TAKSİ',
 }

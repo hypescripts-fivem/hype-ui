@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, reactive, ref, shallowRef, watch, type Component } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, shallowRef, watch, type Component } from 'vue'
 import { Bell, Blend, Check, CircleUser, Server, ClipboardCopy, Download, Share2, Upload, CircleDot, Keyboard, Loader, LogOut, MessageSquare, Palette as PaletteIcon, Pipette, Play, RotateCcw, Shapes, SlidersHorizontal, SquareMenu, SwatchBook, Timer, Volume2 } from '@lucide/vue'
 import { Button, Slider, Switch, Textarea } from '@vezironi/veyra-ui'
 import { onAction, post } from '@/nui/bridge'
@@ -108,6 +108,16 @@ function setStatus(key: keyof Status, value: string) {
 }
 
 const shareCode = computed(() => encodeTheme(sanitizeTheme(draft)))
+const codeBox = ref<HTMLTextAreaElement | null>(null)
+
+function fitCode() {
+  const box = codeBox.value
+  if (!box) return
+  box.style.height = 'auto'
+  box.style.height = `${box.scrollHeight + 2}px`
+}
+
+watch([shareCode, codeBox], () => nextTick(fitCode))
 const copied = ref(false)
 let copiedTimer: ReturnType<typeof setTimeout> | undefined
 
@@ -378,7 +388,7 @@ function pickRadius(radius: RadiusPreset) {
         </div>
 
         <div class="flex min-h-0 flex-1">
-          <section data-scroll class="min-h-0 flex-1 overflow-y-auto p-6 pb-24">
+          <section data-scroll :class="['min-h-0 flex-1 overflow-y-auto p-6', dirty && 'pb-24']">
             <div v-if="tab === 'themes'" class="flex flex-col gap-4">
               <p class="text-xs text-text-faint">{{ t('settings.themes_note') }}</p>
               <div class="grid grid-cols-3 gap-3">
@@ -390,9 +400,10 @@ function pickRadius(radius: RadiusPreset) {
               <SettingsCard :title="t('settings.share.export_title')" :description="t('settings.share.export_desc')" :icon="Upload">
                 <div class="flex flex-col gap-3" data-share>
                   <textarea
+                    ref="codeBox"
                     :value="shareCode"
                     readonly
-                    rows="4"
+                    rows="1"
                     spellcheck="false"
                     class="code"
                     data-test="share-code"
@@ -559,7 +570,7 @@ function pickRadius(radius: RadiusPreset) {
 </template>
 
 <style scoped>
-.win { width: 1000px; height: 660px; max-width: 96vw; max-height: 92vh; box-shadow: 0 30px 60px -20px rgb(0 0 0 / 0.7); }
+.win { width: 1000px; height: 720px; max-width: 96vw; max-height: 92vh; box-shadow: 0 30px 60px -20px rgb(0 0 0 / 0.7); }
 
 .look { display: inline-flex; align-items: center; gap: 7px; padding: 4px 10px; font-size: 12px; font-weight: 500; color: var(--color-text-primary); border: 1px solid var(--color-border); border-radius: 999px; background: var(--color-bg-muted); }
 .look i { width: 8px; height: 8px; border-radius: 50%; }
@@ -583,7 +594,7 @@ function pickRadius(radius: RadiusPreset) {
 
 .grp { margin-top: 4px; padding-top: 12px; font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-text-faint); border-top: 1px solid var(--color-border); }
 
-.code { width: 100%; resize: none; padding: 10px 12px; font-family: var(--font-mono, ui-monospace, monospace); font-size: 11.5px; line-height: 1.5; word-break: break-all; color: var(--color-text-muted); background: var(--color-bg-base); border: 1px solid var(--color-border); border-radius: calc(10px * var(--ui-radius-k, 1)); outline: none; }
+.code { width: 100%; resize: none; padding: 10px 12px; font-family: var(--font-mono, ui-monospace, monospace); font-size: 11.5px; line-height: 1.5; word-break: break-all; color: var(--color-text-muted); background: var(--color-bg-base); border: 1px solid var(--color-border); border-radius: calc(10px * var(--ui-radius-k, 1)); overflow: hidden; }
 .code:focus { color: var(--color-text-primary); border-color: var(--color-text-faint); }
 
 .fade-enter-active, .fade-leave-active { transition: opacity 0.2s; }

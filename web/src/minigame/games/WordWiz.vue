@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref } from 'vue'
-import type { Settings } from '../presets'
+import { isTurkishList, upperWord, type Settings } from '../presets'
 import { scoreGuess } from '../logic'
 
 const props = defineProps<{ settings: Settings['wordWiz']; round: number }>()
@@ -8,6 +8,7 @@ const emit = defineEmits<{ round: [ok: boolean]; meta: [text: string] }>()
 
 const LENGTH = 5
 const answer = props.settings.words[Math.floor(Math.random() * props.settings.words.length)] ?? 'LASER'
+const turkish = isTurkishList(props.settings.words)
 const guesses = ref<{ word: string; marks: ('g' | 'y' | 'x')[] }[]>([])
 const typing = ref('')
 let done = false
@@ -33,8 +34,8 @@ function onKey(event: KeyboardEvent) {
     if (word === answer) { done = true; emit('round', true) }
     else if (guesses.value.length >= props.settings.tries) { done = true; emit('round', false) }
     else tell()
-  } else if (/^[a-z]$/i.test(event.key)) {
-    if (typing.value.length < LENGTH) typing.value += event.key.toUpperCase()
+  } else if (/^[a-zçğıöşüİ]$/i.test(event.key)) {
+    if (typing.value.length < LENGTH) typing.value += upperWord(event.key, turkish)
   } else {
     return
   }

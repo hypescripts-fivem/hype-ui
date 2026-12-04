@@ -146,9 +146,7 @@ onBeforeUnmount(close)
 <style scoped>
 .cf { position: relative; display: flex; align-items: center; gap: 8px; }
 .sw { width: 34px; height: 34px; flex: none; cursor: pointer; border: 1px solid var(--color-border); border-radius: calc(8px * var(--ui-radius-k, 1)); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.06); }
-.sw:focus-visible, .hex:focus, .plane:focus-visible, .hue:focus-visible { outline: 2px solid var(--color-text-muted); outline-offset: 2px; }
 .hex { width: 104px; height: 34px; padding: 0 12px; font-family: var(--font-mono, ui-monospace, monospace); font-size: 12.5px; letter-spacing: 0.04em; color: var(--color-text-primary); background: var(--color-bg-base); border: 1px solid var(--color-border); border-radius: calc(8px * var(--ui-radius-k, 1)); }
-.hex:focus { outline-offset: 0; }
 
 .pop { position: absolute; top: calc(100% + 8px); right: 112px; z-index: 30; display: flex; flex-direction: column; gap: 12px; width: 220px; padding: 12px; background: var(--color-bg-surface); border: 1px solid var(--color-border); border-radius: calc(12px * var(--ui-radius-k, 1)); box-shadow: 0 16px 32px -12px rgb(0 0 0 / 0.6); }
 .pop.above { top: auto; bottom: calc(100% + 8px); }
