@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { defineAsyncComponent, onMounted, ref } from 'vue'
-import { isNative, onAction, post } from './nui/bridge'
+import { onMounted, ref } from 'vue'
+import { onAction, post } from './nui/bridge'
 import { normalizeSettingsOpen, type SettingsOpen } from './settings/open'
 import SettingsPanel from './settings/SettingsPanel.vue'
 import NotifyLayer from './notify/NotifyLayer.vue'
@@ -13,7 +13,6 @@ import MenuLayer from './menu/MenuLayer.vue'
 import RadialLayer from './radial/RadialLayer.vue'
 import MinigameLayer from './minigame/MinigameLayer.vue'
 import { useSettingsStore } from './settings/store'
-const DevPanel = import.meta.env.DEV ? defineAsyncComponent(() => import('./dev/DevPanel.vue')) : null
 
 const settings = ref<SettingsOpen | null>(null)
 const settingsState = useSettingsStore()
@@ -44,5 +43,4 @@ onMounted(() => void post('ui:ready'))
       :player-themes="settings.playerThemes"
       @close="closeSettings" />
   </div>
-  <DevPanel v-if="DevPanel && !isNative" />
 </template>
